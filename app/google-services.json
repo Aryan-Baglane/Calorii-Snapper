@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "654530870752",
+    "firebase_url": "https://nutrisnapapplication-default-rtdb.firebaseio.com",
+    "project_id": "nutrisnapapplication",
+    "storage_bucket": "nutrisnapapplication.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:654530870752:android:337b06a0fa75121169bf85",
+        "android_client_info": {
+          "package_name": "com.example.nutrisnapapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "654530870752-1r8psunimn04quobd67sack9kt6l1ds4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWuWJ_a8DvsW-katXpMS7FE8_RPXv8nAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "654530870752-1r8psunimn04quobd67sack9kt6l1ds4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:654530870752:android:5d82ccb5a55bb12e69bf85",
+        "android_client_info": {
+          "package_name": "com.example.nutrisnapapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "654530870752-r5nkeutfak5jajhvk6rdfpgsv5rr1d6u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nutrisnapapplication",
+            "certificate_hash": "7cb3229a4cb44091769168d400ee0e459cc9e2e1"
+          }
+        },
+        {
+          "client_id": "654530870752-1r8psunimn04quobd67sack9kt6l1ds4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWuWJ_a8DvsW-katXpMS7FE8_RPXv8nAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "654530870752-1r8psunimn04quobd67sack9kt6l1ds4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
